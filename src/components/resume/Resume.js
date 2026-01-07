@@ -1,18 +1,17 @@
 import classes from "./Resume.module.css";
-import { useState, useEffect } from "react";
 
 function Resume() {
   return (
     <section className={classes.resume}>
         <div className={classes.pdf_preview}>
-          <img src="/resume.jpg" alt="Resume Preview" className={classes.pdf_image} />
           <a
-            href="/Varshith-resume.pdf"
+            href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className={classes.pdf_download}
             download
           >
+         <img src="/resume.jpg" alt="Resume Preview" className={classes.pdf_image} />
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -30,6 +29,7 @@ function Resume() {
             </svg>
           </a>
         </div>
+        
     </section>
   );
 }

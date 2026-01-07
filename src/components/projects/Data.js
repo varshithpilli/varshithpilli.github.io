@@ -69,7 +69,7 @@ export const projectsData = [
     alt: "Image of Nerdhub",
     title: "NerdHub",
     description: 
-      "NerdHub is my personal playground for all things tech or therwise, a space where I showcase the side projects I build for fun",
+      "NerdHub is my personal playground for all things tech or otherwise, a space where I showcase the side projects I build for fun",
     git: "https://github.com/varshithpilli/nerdhub",
     tech: [
       {

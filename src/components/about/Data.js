@@ -19,10 +19,6 @@ const Data = [
         id: 4,
         skill: "Go",
       },
-      {
-        id: 5,
-        skill: "JS",
-      },
     ],
   },
   {
