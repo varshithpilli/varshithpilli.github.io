@@ -34,12 +34,10 @@ function Home() {
         </li>
         <li>
           <a
-            href="https://x.com/thesixthdude"
+            href="mailto:var@varzone.in"
             className={classes.social}
-            rel="noreferrer"
-            target="_blank"
           >
-            <i className="fa-brands fa-square-x-twitter"></i>
+            <i class="fa-solid fa-square-envelope"></i>
           </a>
         </li>
       </ul>
