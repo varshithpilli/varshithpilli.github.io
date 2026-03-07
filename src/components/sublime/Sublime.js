@@ -15,7 +15,7 @@ import classes from "./Sublime.module.css";
 
 const Projects = lazy(() => import("../projects/Projects"));
 const About = lazy(() => import("../about/About"));
-const Contact = lazy(() => import("../contact/Contact"));
+// const Contact = lazy(() => import("../contact/Contact"));
 const Resume = lazy(() => import("../resume/Resume"));
 
 const router = createHashRouter([  // Use createHashRouter instead
@@ -35,10 +35,10 @@ const router = createHashRouter([  // Use createHashRouter instead
     path: "work",
     element: <Wrapper comp={<Projects />} />,
   },
-  {
-    path: "contact",
-    element: <Wrapper comp={<Contact />} />,
-  },
+  // {
+  //   path: "contact",
+  //   element: <Wrapper comp={<Contact />} />,
+  // },
   {
     path: "resume",
     element: <Wrapper comp={<Resume />} />,

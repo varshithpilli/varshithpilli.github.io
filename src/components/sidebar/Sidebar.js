@@ -23,9 +23,9 @@ function Sidebar() {
             <i className="fa-brands fa-css3"></i>Work.css
           </Link>
 
-          <Link className={classes.navItem} to="/contact">
+          {/* <Link className={classes.navItem} to="/contact">
             <i className="fa-brands fa-html5"></i>Contact.html
-          </Link>
+          </Link> */}
           <Link className={classes.navItem} to="/resume">
             <i className="fa-brands fa-markdown"></i>Resume.md
           </Link>

@@ -28,12 +28,12 @@ function Tabs() {
         >
           Work.css
         </NavLink>
-        <NavLink
+        {/* <NavLink
           className={({ isActive }) => (isActive ? activeLink : link)}
           to="/contact"
         >
           Contact.html
-        </NavLink>
+        </NavLink> */}
         <NavLink
           className={({ isActive }) => (isActive ? activeLink : link)}
           to="/resume"
